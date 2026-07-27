@@ -16,7 +16,7 @@ from google import genai
 from google.genai import types
 
 _client = None
-CHAT_MODEL = "gemini-2.5-flash"
+CHAT_MODEL = "gemini-2.5-flash-lite"
 
 
 def get_client() -> genai.Client:
