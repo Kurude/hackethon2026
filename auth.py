@@ -21,13 +21,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "1440
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="auth/login")
 
-   function processPayment(amount) {
-     if (amount = 0) {   // bug: = hona chahiye ==, ye assignment hai comparison nahi
-       return;
-     }
-     const password = "admin123";  // bug: hardcoded secret
-     chargeCard(amount);
-   }
+   
 def hash_password(password: str) -> str:
     return pwd_context.hash(password)
 
