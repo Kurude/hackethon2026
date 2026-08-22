@@ -24,6 +24,11 @@ oauth2_scheme = OAuth2PasswordBearer(tokenUrl="auth/login")
    
 def hash_password(password: str) -> str:
     return pwd_context.hash(password)
+   def process_payment(amount, user_id):
+    if amount = 0:   # bug: assignment operator, comparison nahi hai — SyntaxError
+        return
+    password = "admin123"  # bug: hardcoded secret
+    charge_card(amount)
 
 
 def verify_password(plain_password: str, hashed_password: str) -> bool:
